@@ -39,6 +39,13 @@ Read the chapters in order. Each chapter contains explanations, C# examples, com
 | 20 | [Practice Set with Solutions](docs/20-PRACTICE-SET-WITH-SOLUTIONS.md) | 15 coding exercises with solutions |
 | 21 | [OOP Relationships & SOLID](docs/21-OOP-RELATIONSHIPS-SOLID.md) | Association, aggregation, composition, coupling and SOLID |
 | 22 | [Equality, Comparison & Comparers](docs/22-EQUALITY-COMPARISON-COMPARERS.md) | Equals, GetHashCode, IComparable, IComparer and custom equality |
+| 23 | [IPA-by-IPA Concept Map](docs/23-IPA-BY-IPA-CONCEPT-MAP.md) | Exact method names and concepts for all 54 available IPA folders |
+| 24 | [Detailed Java-to-C# Translation Guide](docs/24-JAVA-TO-CSHARP-TRANSLATION-GUIDE.md) | Input, types, arrays, collections, LINQ, OOP, exceptions and formatting conversion |
+
+## Additional IPA-specific references
+
+- [Exact IPA-by-IPA concept map](docs/23-IPA-BY-IPA-CONCEPT-MAP.md) maps the method names and patterns in all 54 available IPA folders. It also distinguishes concepts present in the code from broader .NET topics.
+- [Detailed Java-to-C# translation guide](docs/24-JAVA-TO-CSHARP-TRANSLATION-GUIDE.md) is useful when you understand a Java solution but need to write the equivalent C# code.
 
 ## How to read the priority labels
 
