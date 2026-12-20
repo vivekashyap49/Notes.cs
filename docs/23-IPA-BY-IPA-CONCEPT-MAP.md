@@ -43,7 +43,7 @@ Companion repository: https://github.com/vivekashyap49/TCS-IPA-.cs
 | 31 | Music | findAvg, SortDur | Average, sorting by duration |
 | 32 | TravelAgencies | findAgencyWithHighestPackagePrice, agencyDetailsForGivenIdAndType | Maximum, search by ID and type, case-insensitive comparison |
 | 33 | Newspaper | findTotalPriceByPublicationYear, searchNewspaperByName | Sum by year, search by name |
-| 34 | Player3 | findPlayerName | Search and return a name |
+| 34 | Player3 | findPlayerName | Filter by country and runs, then return sorted matching players |
 | 35 | Car | RemoveAndRearrange | Remove by ID, build a new array, resize/copy, renumber remaining records |
 | 36 | MobileDetails | getTotalPrice, getSecondMin | Sum, second minimum, comparison |
 | 37 | Song | findSongDurationForArtist, getSongsInAscendingOrder | Filter by artist, sort ascending |
@@ -119,7 +119,7 @@ Know for, foreach, if, else, break, continue and early return.
 ### D. Search and filter
 
 ~~~csharp
-static Employee FindById(Employee[] employees, int id)
+static Employee? FindById(Employee[] employees, int id)
 {
     foreach (Employee employee in employees)
     {
