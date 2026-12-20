@@ -221,7 +221,7 @@ int? secondHighest = salaries
     .Distinct()
     .OrderByDescending(x => x)
     .Skip(1)
-    .Cast<int?>()
+    .Select(value => (int?)value)
     .FirstOrDefault();
 
 int? secondLowest = salaries
