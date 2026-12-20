@@ -68,6 +68,8 @@ A lambda can be:
 Lambdas are used heavily with LINQ:
 
 ~~~csharp
+using System.Linq;
+
 int[] numbers = { 1, 2, 3, 4, 5 };
 var even = numbers.Where(number => number % 2 == 0);
 ~~~
