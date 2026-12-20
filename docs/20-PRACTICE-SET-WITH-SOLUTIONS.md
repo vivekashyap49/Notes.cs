@@ -200,6 +200,8 @@ class Employee
     public int Id { get; set; }
     public string Name { get; set; } = "";
     public double Salary { get; set; }
+    public int Age { get; set; }
+    public string Department { get; set; } = "";
 }
 
 static double? SecondLowestSalary(Employee[] employees)
@@ -209,7 +211,7 @@ static double? SecondLowestSalary(Employee[] employees)
         .Distinct()
         .OrderBy(salary => salary)
         .Skip(1)
-        .Cast<double?>()
+        .Select(salary => (double?)salary)
         .FirstOrDefault();
 }
 ~~~
