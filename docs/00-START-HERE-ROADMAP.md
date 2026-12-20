@@ -17,7 +17,9 @@ Do not try to memorise every page in one sitting. Learn one concept, type the co
 | 4. Data processing | 11 | Filter, sort, group and calculate using loops and LINQ |
 | 5. Reliability | 12–14 | Handle errors, use delegates/events and work with files |
 | 6. Advanced | 15 | Understand generics, nullable types, async/await and runtime concepts |
-| 7. Assessment | 16–19 | Solve IPA patterns, convert Java logic to C#, and revise interview concepts |
+| 7. Assessment | 16, 18–20, 23 | Solve reusable IPA patterns, practise question types, review solutions and map every available IPA folder |
+| 8. Language bridge | 17, 24 | Quickly compare Java syntax with C# and learn detailed Java-to-C# translation rules |
+| 9. Design and deeper theory | 21–22 | Revise OOP relationships, SOLID, equality, sorting and comparers |
 
 ## Priority labels used in these notes
 
@@ -43,7 +45,18 @@ Most object-based IPA questions follow this shape:
 
 **IMPORTANT — IPA CORE:** Classes, objects, constructors, fields/properties, arrays, loops, methods, conditions, string comparison, sorting, aggregation and return types.
 
-**IMPORTANT — ASKED IN IPA:** Examples represented in your preparation set and existing IPA practice repository include course average/filter/sort, player filtering and lowest runs, employee second-lowest salary and age count, removing a car by ID, resort average price, character frequency/run-length counting, and sorting/filtering records.
+**IMPORTANT — ASKED IN IPA:** Examples represented in the companion IPA and practice repositories include course average/filter/sort, player filtering, employee salary ranking and age count, removing a car by ID, resort average price, character frequency/run-length counting, and sorting/filtering records. Chapter 23 lists the exact method names for the available IPA folders.
+
+## How to use the later reference chapters
+
+- Chapter 16 teaches reusable IPA algorithms such as filter, count, min/max, average, sorting, second distinct value and remove-by-ID.
+- Chapter 17 is a quick Java-to-C# conversion sheet.
+- Chapter 18 maps broader IPA question patterns to the required concepts.
+- Chapter 19 is for quick revision, interview questions and MCQs.
+- Chapter 20 contains practice problems with solutions.
+- Chapters 21 and 22 cover deeper OOP design, equality and custom sorting.
+- Chapter 23 maps the method names and concepts in all 54 available IPA folders in the companion repository.
+- Chapter 24 explains Java-to-C# conversion in detail.
 
 ## One important correction before you study Collections
 
