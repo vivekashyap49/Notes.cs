@@ -99,9 +99,14 @@ Useful operations:
 HashSet<int> first = new HashSet<int> { 1, 2, 3 };
 HashSet<int> second = new HashSet<int> { 3, 4, 5 };
 
-first.UnionWith(second);        // {1,2,3,4,5}
-first.IntersectWith(second);    // common values
-first.ExceptWith(second);       // values only in first
+HashSet<int> union = new HashSet<int>(first);
+union.UnionWith(second); // {1,2,3,4,5}
+
+HashSet<int> intersection = new HashSet<int>(first);
+intersection.IntersectWith(second); // {3}
+
+HashSet<int> difference = new HashSet<int>(first);
+difference.ExceptWith(second); // {1,2}
 ~~~
 
 HashSet is useful for duplicate detection and distinct values. It does not provide an index-based ordering contract.
@@ -234,3 +239,57 @@ Ask these questions:
 6. Do I need sorted unique values? Use SortedSet<T>.
 
 **IMPORTANT — IPA CORE:** Learn List<T>, Dictionary<TKey,TValue> and HashSet<T> well. Understand why the question needs a collection instead of selecting one randomly.
+
+
+## 11. Legacy and concurrent collections
+
+### Non-generic collections
+
+The older System.Collections namespace includes:
+
+- ArrayList: resizable collection of object values.
+- Hashtable: key/value collection using object keys and values.
+- Queue and Stack: non-generic FIFO and LIFO collections.
+
+They can store mixed types, but that reduces compile-time type safety and can require casting and boxing/unboxing.
+
+~~~csharp
+using System.Collections;
+
+ArrayList legacyItems = new ArrayList();
+legacyItems.Add(10);
+legacyItems.Add("Hello");
+
+int number = (int)legacyItems[0];
+~~~
+
+For modern C# code, prefer generic alternatives:
+
+| Legacy type | Preferred generic type |
+|---|---|
+| ArrayList | List<T> |
+| Hashtable | Dictionary<TKey,TValue> |
+| Queue | Queue<T> |
+| Stack | Stack<T> |
+
+### Concurrent collections
+
+The System.Collections.Concurrent namespace provides thread-safe collections for multi-threaded applications.
+
+Examples:
+- ConcurrentDictionary<TKey,TValue>
+- ConcurrentQueue<T>
+- ConcurrentStack<T>
+- BlockingCollection<T>
+
+~~~csharp
+using System.Collections.Concurrent;
+
+ConcurrentDictionary<string, int> scores =
+    new ConcurrentDictionary<string, int>();
+
+scores.TryAdd("Asha", 90);
+scores.AddOrUpdate("Asha", 1, (key, oldValue) => oldValue + 5);
+~~~
+
+Use concurrent collections when multiple threads need to access and update shared collection state. They are usually unnecessary for a simple single-threaded IPA console solution.
