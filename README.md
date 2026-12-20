@@ -31,8 +31,10 @@ Read the chapters in order. Each chapter contains explanations, C# examples, com
 | 14 | [File I/O & JSON](docs/14-FILE-IO-AND-JSON.md) | Files, streams, disposal and JSON serialization |
 | 15 | [Advanced C# Concepts](docs/15-ADVANCED-CSharp-CONCEPTS.md) | Nullable types, pattern matching, async/await, GC, reflection |
 | 16 | [IPA Algorithms & Patterns](docs/16-IPA-ALGORITHMS-AND-PATTERNS.md) | Filter, min/max, average, count, second distinct, edge cases |
-| 17 | [Java to C# Cheat Sheet](docs/17-JAVA-TO-CSharp-CHEATSHEET.md) | Syntax conversion and common Java-to-C# mistakes |
-| 18 | [IPA Question Map](docs/18-IPA-QUESTION-MAP.md) | Question-pattern-to-concept mapping and reusable approaches |
+| 17 | [IPA-by-IPA Concept Map](docs/17-IPA-BY-IPA-CONCEPT-MAP.md) | Maps all 54 available IPA folders to their models, methods and concepts |
+| 17A | [Java-to-C# Quick Cheat Sheet](docs/17-JAVA-TO-CSharp-CHEATSHEET.md) | Fast syntax conversion and common Java-to-C# mistakes |
+| 18 | [IPA Question Pattern Map](docs/18-IPA-QUESTION-MAP.md) | Maps the discussed question families to reusable approaches |
+| 18A | [Detailed Java-to-C# Translation Guide](docs/18-JAVA-TO-CSHARP-TRANSLATION-GUIDE.md) | Detailed input, collections, LINQ, inheritance and exception conversions |
 | 19 | [Revision, Interview Questions & MCQs](docs/19-REVISION-INTERVIEW-MCQS.md) | Theory revision and self-test |
 | 20 | [Practice Set with Solutions](docs/20-PRACTICE-SET-WITH-SOLUTIONS.md) | 15 coding exercises with solutions |
 | 21 | [OOP Relationships & SOLID](docs/21-OOP-RELATIONSHIPS-SOLID.md) | Association, aggregation, composition, coupling and SOLID |
@@ -87,7 +89,7 @@ Many code blocks in the notes are focused snippets (a method, class or concept),
 
 ## Related practice repository
 
-- [TCS IPA C# Solutions](https://github.com/vivekashyap49/TCS-IPA-.cs) — converted IPA solutions and standalone practice programs.
+- [TCS IPA C# Solutions](https://github.com/vivekashyap49/TCS-IPA-.cs) — 54 available IPA folders plus 71 standalone practice programs. IPA47 is not present in the source repository.
 - [OOP in Java](https://github.com/vivekashyap49/oops_in_java) — a reference for the phase-wise, detailed teaching style used while organising these notes.
 - [Cognizant Technical Assessment](https://github.com/vivekashyap49/Cognizant-Technical-Assessment) — a reference for theory + code + practice-oriented preparation.
 
