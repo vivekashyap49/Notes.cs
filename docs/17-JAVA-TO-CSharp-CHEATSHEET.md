@@ -1,4 +1,4 @@
-# 17 — Java to C# Conversion Cheat Sheet
+# Java-to-C# Quick Cheat Sheet
 
 This chapter is especially useful when you understand Java logic but need to write the same solution in C#.
 
