@@ -86,6 +86,7 @@ Implement IComparable<T> when a type has a natural default order.
 ~~~csharp
 class Product : IComparable<Product>
 {
+    public string Name { get; set; } = "";
     public double Price { get; set; }
 
     public int CompareTo(Product? other)
