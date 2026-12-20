@@ -85,7 +85,7 @@ Do not assume that every IPA question requires LINQ, Dictionary or List. Several
 - [ ] Print only what the required output format asks for.
 - [ ] Compile and test with a normal case and at least two edge cases.
 
-For the complete map of the **54 available IPA folders**, including each model class, processing method and concept, read [IPA-by-IPA Concept Map](17-IPA-BY-IPA-CONCEPT-MAP.md). For detailed Java-to-C# conversions, read [the translation guide](18-JAVA-TO-CSHARP-TRANSLATION-GUIDE.md).
+For the complete map of the **54 available IPA folders**, including each model class, processing method and concept, read [IPA-by-IPA Concept Map](23-IPA-BY-IPA-CONCEPT-MAP.md). For detailed Java-to-C# conversions, read [the translation guide](24-JAVA-TO-CSHARP-TRANSLATION-GUIDE.md).
 
 ## How to practise
 
