@@ -178,15 +178,21 @@ yield return returns one value and pauses the iterator until the next item is re
 Asynchronous programming allows an operation to be awaited without blocking the current thread while it is waiting for I/O.
 
 ~~~csharp
+using System.IO;
+using System.Threading.Tasks;
+
 static async Task<string> ReadFileAsync(string path)
 {
     return await File.ReadAllTextAsync(path);
 }
 
-static async Task Main()
+class Program
 {
-    string content = await ReadFileAsync("notes.txt");
-    Console.WriteLine(content);
+    static async Task Main()
+    {
+        string content = await ReadFileAsync("notes.txt");
+        Console.WriteLine(content);
+    }
 }
 ~~~
 
