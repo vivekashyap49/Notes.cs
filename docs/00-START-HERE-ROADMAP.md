@@ -96,6 +96,46 @@ For every example:
 4. Test no-match and duplicate-value cases.
 5. Explain why the return type is correct.
 
+## 31-day study sequence
+
+Use this as a parallel self-study plan alongside your training. The goal is not to finish every advanced topic at the same depth; protect enough time for OOP, collections and problem solving.
+
+| Day | Study focus | Practice target |
+|---:|---|---|
+| 1 | C# vs .NET, CLR, SDK, project structure | Create and run a console project |
+| 2 | Variables, data types, casting and operators | Calculator and unit conversion |
+| 3 | Input/output, Parse and TryParse | Read mixed input and validate values |
+| 4 | if/else, switch and logical operators | Grade and eligibility programs |
+| 5 | for, while, do-while and foreach | Number patterns, factorial and digit sum |
+| 6 | Methods, return types, overloading, ref/out | Calculator using separate methods |
+| 7 | Arrays and array traversal | Sum, average, minimum and maximum |
+| 8 | Strings, char methods and StringBuilder | Reverse, palindrome and frequency |
+| 9 | Classes, objects and constructors | Student and Product model classes |
+| 10 | Fields, properties, access modifiers and encapsulation | BankAccount with validation |
+| 11 | Static members, null and object arrays | Search an employee by ID |
+| 12 | Inheritance and base constructor | Person → Student and Faculty |
+| 13 | Polymorphism, overloading and overriding | Vehicle hierarchy |
+| 14 | Abstract classes, interfaces, structs and enums | Shape and payment examples |
+| 15 | OOP revision and IPA42 | Explain and recreate the inheritance pattern |
+| 16 | Arrays of objects and filtering | Filter records by one/two conditions |
+| 17 | List<T> and generic collections | Add, update, search and remove objects |
+| 18 | Dictionary<TKey,TValue> and HashSet<T> | Frequency count and duplicate removal |
+| 19 | Stack, Queue, LinkedList and sorted collections | Ticket queue and undo-stack examples |
+| 20 | LINQ: Where, Select, OrderBy | Filter and sort model objects |
+| 21 | LINQ: Distinct, GroupBy and aggregates | Count, sum, average and second distinct |
+| 22 | Searching, min/max and second-highest patterns | Solve 3 timed IPA-style methods |
+| 23 | Exceptions and custom exceptions | Bank transfer and insufficient balance |
+| 24 | Parsing, formatting and CultureInfo | Match exact numeric output |
+| 25 | DateTime, files and JSON | Timestamp and simple file operations |
+| 26 | Delegates, lambda expressions and events | Func, Action and event example |
+| 27 | Advanced C#: nullable, tuples, pattern matching, generics | Read and modify advanced examples |
+| 28 | IPA01–IPA18 | Solve without copying the repository code |
+| 29 | IPA19–IPA40 | Focus on filters, averages, sorting and min/max |
+| 30 | IPA41–IPA55 and standalone Practice programs | Focus on OOP, exceptions and edge cases |
+| 31 | Full revision and mock assessment | One timed mock; review every mistake |
+
+**Priority if time becomes limited:** finish fundamentals, OOP, arrays, strings, List/Dictionary/HashSet, LINQ filtering/sorting and the IPA patterns first. Delegates, events, reflection and advanced runtime topics can be revised after the core assessment syllabus.
+
 ## Official references
 
 - [Microsoft C# guide](https://learn.microsoft.com/dotnet/csharp/)
