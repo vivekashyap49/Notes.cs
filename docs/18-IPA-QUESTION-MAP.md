@@ -1,4 +1,4 @@
-# 18 — IPA Question Map: Concepts to Practise
+# IPA Question Pattern Map: Concepts to Practise
 
 This map links the question patterns discussed during preparation with the C# concepts and chapters needed to solve them. The examples are study patterns; actual assessment questions and wording can vary by batch.
 
